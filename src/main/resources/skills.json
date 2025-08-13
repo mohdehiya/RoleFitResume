@@ -1,0 +1,11 @@
+{
+  "Java": ["java"],
+  "Spring Boot": ["spring boot", "springboot", "spring framework"],
+  "React": ["react", "reactjs", "react.js"],
+  "MySQL": ["mysql", "mariadb"],
+  "CI/CD": ["ci/cd", "ci cd", "continuous integration", "jenkins", "github actions"],
+  "Docker": ["docker", "container"],
+  "Kubernetes": ["kubernetes", "k8s"],
+  "REST": ["rest", "restful", "rest api"],
+  "Git": ["git", "github", "gitlab"]
+}

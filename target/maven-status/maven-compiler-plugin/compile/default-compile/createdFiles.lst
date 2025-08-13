@@ -1,0 +1,9 @@
+com\rolefitresume\dto\AnalyzeResponse.class
+com\rolefitresume\dto\AnalyzeRequest.class
+com\rolefitresume\dto\MatchedSkill.class
+com\rolefitresume\controller\AnalyzeController.class
+com\example\rolefitresume\config\SecurityConfig.class
+com\rolefitresume\service\SkillService$1.class
+com\rolefitresume\service\SkillService.class
+com\rolefitresume\RoleFitResumeApplication.class
+com\rolefitresume\controller\HelloController.class

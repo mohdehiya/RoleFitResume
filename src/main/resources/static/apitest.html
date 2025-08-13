@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>api test</title>
+</head>
+<body>
+    <h2>Login Test</h2>
+  <label>Username:</label>
+  <input type="text" id="username"><br><br>
+  
+  <label>Password:</label>
+  <input type="password" id="password"><br><br>
+  
+  <button onclick="sendRequest()">Send Request</button>
+  
+  <pre id="result"></pre>
+
+  <script>
+    function sendRequest() {
+      const username = document.getElementById("username").value;
+      const password = document.getElementById("password").value;
+
+      fetch("http://localhost:8080/login", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          username: username,
+          password: password
+        })
+      })
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("result").textContent = data;
+      })
+      .catch(error => {
+        document.getElementById("result").textContent = "Error: " + error;
+      });
+    }
+  </script>
+</body>
+</html>
